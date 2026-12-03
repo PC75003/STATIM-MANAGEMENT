@@ -17,6 +17,7 @@ const STATIC_ROUTES = [
   ["/recrutement", 0.8],
   ["/coaching", 0.8],
   ["/blog", 0.6],
+  ["/faq", 0.6],
   ["/contact", 0.8],
 ];
 
