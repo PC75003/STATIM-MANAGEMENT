@@ -84,7 +84,8 @@ export default function Header({ lang }) {
   }, [open]);
 
   return (
-    <header className={`hdr ${scrolled ? "hdr-scrolled" : ""}`}>
+    <>
+      <header className={`hdr ${scrolled ? "hdr-scrolled" : ""}`}>
       <a href="#contenu" className="skip-link">{d.nav.skip}</a>
       <div className="container hdr-inner">
         <Link href={L("/")} className="hdr-logo" aria-label={d.nav.logoAria}>
@@ -134,8 +135,10 @@ export default function Header({ lang }) {
           <span className={open ? "x" : ""} />
         </button>
       </div>
+      </header>
 
-      {/* Mobile drawer */}
+      {/* Tiroir mobile — rendu hors du <header> : un ancêtre avec backdrop-filter
+          crée un containing-block et casserait le position:fixed du tiroir. */}
       <div className={`hdr-mobile ${open ? "open" : ""}`}>
         <nav aria-label={d.nav.mobile}>
           <Link href={L("/a-propos")} onClick={() => setOpen(false)}>{d.nav.about}</Link>
@@ -152,6 +155,6 @@ export default function Header({ lang }) {
           </div>
         </nav>
       </div>
-    </header>
+    </>
   );
 }
