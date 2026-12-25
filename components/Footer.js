@@ -39,6 +39,7 @@ export default function Footer({ lang }) {
             <Link href={L("/references")}>{f.linkReferences}</Link>
             <Link href={L("/blog")}>{f.linkBlog}</Link>
             <Link href={L("/faq")}>{f.linkFaq}</Link>
+            <Link href={L("/tarifs")}>{f.linkTarifs}</Link>
             <Link href={L("/contact")}>{f.linkContact}</Link>
           </nav>
 

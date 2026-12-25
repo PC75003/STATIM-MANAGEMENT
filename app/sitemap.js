@@ -12,6 +12,7 @@ const STATIC_ROUTES = [
   ["/solutions-rh", 0.9],
   ["/drh-externalisee", 0.9],
   ["/drh-temps-partage", 0.9],
+  ["/tarifs", 0.8],
   ["/audit-rh", 0.8],
   ["/conseil-rh", 0.9],
   ["/entretiens-professionnels", 0.9],
