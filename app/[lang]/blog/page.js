@@ -36,7 +36,6 @@ export default function Page({ params }) {
               </article>
             ))}
           </div>
-          <p className="tmo-note" style={{ textAlign: "center", marginTop: "2.5rem" }}>{d.note}</p>
         </div>
       </section>
 
