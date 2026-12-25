@@ -64,6 +64,16 @@ export default function Page({ params }) {
             {post.body.map(([tag, txt], i) =>
               tag === "h2" ? <h2 key={i}>{txt}</h2> : <p key={i}>{txt}</p>
             )}
+            {post.related && post.related.length > 0 && (
+              <>
+                <h2>{d.related}</h2>
+                <ul>
+                  {post.related.map(([label, path], i) => (
+                    <li key={i}><Link href={L(path)} className="value-link">{label}</Link></li>
+                  ))}
+                </ul>
+              </>
+            )}
             <p style={{ marginTop: "2.5rem" }}>
               <Link href={L("/blog")} className="value-link">{d.back}</Link>
             </p>
