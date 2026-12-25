@@ -119,6 +119,7 @@ export default function Header({ lang }) {
           </div>
           <Link href={L("/references")}>{d.nav.references}</Link>
           <Link href={L("/blog")}>{d.nav.blog}</Link>
+          <Link href={L("/tarifs")}>{d.nav.tarifs}</Link>
           <Link href={L("/contact")}>{d.nav.contact}</Link>
         </nav>
 
@@ -151,6 +152,7 @@ export default function Header({ lang }) {
             <Link key={s.href} href={s.href} className="indent" onClick={() => setOpen(false)}>{s.label}</Link>
           ))}
           <Link href={L("/blog")} onClick={() => setOpen(false)}>{d.nav.blog}</Link>
+          <Link href={L("/tarifs")} onClick={() => setOpen(false)}>{d.nav.tarifs}</Link>
           <Link href={L("/contact")} onClick={() => setOpen(false)}>{d.nav.contact}</Link>
           <a href={diagUrl} className="btn btn-accent" onClick={() => setOpen(false)}>{d.nav.cta}</a>
           <div className="hdr-mobile-lang">
