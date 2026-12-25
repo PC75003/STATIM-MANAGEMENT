@@ -47,6 +47,9 @@ export default function ServiceLayout({ lang = "fr", slug }) {
         <div className="container split">
           <div className="prose">
             {s.intro.map((p, i) => <p key={i}>{p}</p>)}
+            {slug === "drh-externalisee" && (
+              <p><Link href={L("/drh-temps-partage")} className="value-link">{d.service.seeTempsPartage}</Link></p>
+            )}
 
             {s.sections.map((sec, i) => (
               <div key={i}>

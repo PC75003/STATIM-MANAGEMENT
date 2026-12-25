@@ -91,7 +91,7 @@ export default function Home({ params }) {
             {d.services.map((s) => (
               <Link href={L(`/${s.slug}`)} className="svc-card reveal" key={s.slug}>
                 <div className="svc-img">
-                  <Image src={s.img} alt="" fill loading="lazy" sizes="(max-width:700px) 100vw, 380px" style={{ objectFit: "cover" }} />
+                  <Image src={s.img} alt={s.title} fill loading="lazy" sizes="(max-width:700px) 100vw, 380px" style={{ objectFit: "cover" }} />
                 </div>
                 <div className="svc-body">
                   <h3>{s.title}</h3>
@@ -101,6 +101,9 @@ export default function Home({ params }) {
               </Link>
             ))}
           </div>
+          <p className="reveal" style={{ textAlign: "center", marginTop: "2.5rem" }}>
+            <Link href={L("/drh-temps-partage")} className="value-link">{d.solutionsTempsPartage}</Link>
+          </p>
         </div>
       </section>
 

@@ -63,7 +63,10 @@ export default function Header({ lang }) {
   const d = getDict(lang);
   const L = (p) => href(lang, p);
   const diagUrl = lang === "en" ? "/diagnostic-en.html" : "/diagnostic.html";
-  const SOLUTIONS = d.home.services.map((s) => ({ href: L(`/${s.slug}`), label: s.title }));
+  const SOLUTIONS = [
+    ...d.home.services.map((s) => ({ href: L(`/${s.slug}`), label: s.title })),
+    { href: L("/drh-temps-partage"), label: d.drhTempsPartage.title },
+  ];
 
   const pathname = usePathname() || "/";
   const canonical = toCanonicalPath(pathname);

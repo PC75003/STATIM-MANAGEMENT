@@ -31,7 +31,7 @@ export default function Page({ params }) {
               return (
                 <Link href={L(`/${slug}`)} className="svc-card" key={slug}>
                   <div className="svc-img">
-                    <Image src={SERVICE_IMG[slug]} alt="" fill loading="lazy" sizes="(max-width:700px) 100vw, 380px" style={{ objectFit: "cover" }} />
+                    <Image src={SERVICE_IMG[slug]} alt={s.nav} fill loading="lazy" sizes="(max-width:700px) 100vw, 380px" style={{ objectFit: "cover" }} />
                   </div>
                   <div className="svc-body">
                     <h3>{s.nav}</h3>
