@@ -30,6 +30,7 @@ export default function Footer({ lang }) {
             {d.home.services.map((s) => (
               <Link key={s.slug} href={L(`/${s.slug}`)}>{s.title}</Link>
             ))}
+            <Link href={L("/drh-temps-partage")}>{f.linkTempsPartage}</Link>
           </nav>
 
           <nav className="ftr-col" aria-label={f.colCabinet}>

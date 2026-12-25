@@ -7,7 +7,8 @@ STATIM MANAGEMENT est un cabinet de conseil en ressources humaines créé en 201
 Directeur de la publication : Pierre Chevalier. Contact : contact@statim-management.fr. Site : https://www.statim-management.fr (English: https://www.statim-management.fr/en).
 
 ## Services
-- [DRH externalisée à temps partagé](https://www.statim-management.fr/drh-externalisee) : pilotage de la fonction RH à temps partagé pour PME.
+- [DRH externalisé](https://www.statim-management.fr/drh-externalisee) : pilotage de la fonction RH par un DRH externalisé pour PME.
+- [DRH à temps partagé](https://www.statim-management.fr/drh-temps-partage) : une direction RH expérimentée quelques jours par mois, sans recruter à temps plein.
 - [Audit RH](https://www.statim-management.fr/audit-rh) : conformité, organisation et paie.
 - [Conseil RH](https://www.statim-management.fr/conseil-rh) : droit du travail et relations sociales.
 - [Entretiens de parcours professionnels](https://www.statim-management.fr/entretiens-professionnels) : externalisation, réforme appliquée.
