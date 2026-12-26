@@ -57,7 +57,10 @@ export default function RootLayout({ children, params }) {
     image: `https://www.statim-management.fr/images/og-statim-${lang === "en" ? "en" : "fr"}.jpg`,
     email: "contact@statim-management.fr",
     foundingDate: "2010",
-    sameAs: ["https://www.linkedin.com/in/pierre-chevalier-drh-externalise/"],
+    sameAs: [
+      "https://www.linkedin.com/in/pierre-chevalier-drh-externalise/",
+      "https://share.google/PGJTM4DxKrctL1xr5",
+    ],
     founder: {
       "@type": "Person",
       name: "Pierre Chevalier",
