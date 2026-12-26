@@ -39,7 +39,15 @@ export default function Page({ params }) {
     inLanguage: lang === "en" ? "en-GB" : "fr-FR",
     image: `https://www.statim-management.fr/images/og-statim-${lang === "en" ? "en" : "fr"}.jpg`,
     mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
-    author: { "@type": "Person", name: "Pierre Chevalier", url: "https://www.linkedin.com/in/pierre-chevalier-drh-externalise/" },
+    author: {
+      "@type": "Person",
+      name: "Pierre Chevalier",
+      url: "https://www.linkedin.com/in/pierre-chevalier-drh-externalise/",
+      sameAs: [
+        "https://www.linkedin.com/in/pierre-chevalier-drh-externalise/",
+        "https://www.drh-externalise.com/",
+      ],
+    },
     publisher: {
       "@type": "Organization",
       name: "STATIM MANAGEMENT",

@@ -65,6 +65,10 @@ export default function RootLayout({ children, params }) {
       "@type": "Person",
       name: "Pierre Chevalier",
       url: "https://www.linkedin.com/in/pierre-chevalier-drh-externalise/",
+      sameAs: [
+        "https://www.linkedin.com/in/pierre-chevalier-drh-externalise/",
+        "https://www.drh-externalise.com/",
+      ],
     },
     areaServed: [{ "@type": "Country", name: "France" }, { "@type": "Place", name: "Europe" }],
     address: {
