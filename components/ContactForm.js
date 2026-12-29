@@ -41,6 +41,14 @@ export default function ContactForm({ lang = "fr" }) {
       });
       if (!res.ok) throw new Error();
       setStatus("ok");
+      // Conversion GA4 : prospect genere via le formulaire de contact.
+      // gtag n'existe que si l'utilisateur a accepte les cookies (voir Analytics.js).
+      if (typeof window !== "undefined" && typeof window.gtag === "function") {
+        window.gtag("event", "generate_lead", {
+          form_name: "contact",
+          page_path: window.location.pathname,
+        });
+      }
       setForm({ nom: "", societe: "", email: "", tel: "", message: "", company: "" });
     } catch {
       setStatus("senderror");
