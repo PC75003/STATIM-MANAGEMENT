@@ -24,6 +24,7 @@ export function generateMetadata({ params }) {
     metadataBase: new URL("https://www.statim-management.fr"),
     title: { default: d.defaultTitle, template: d.titleTemplate },
     description: d.defaultDescription,
+    verification: { google: "90snUl6xWle4qAS2pgBCX033GwkzOvaY4_Ab6dwL-LY" },
     alternates: buildAlternates(lang, "/"),
     openGraph: {
       type: "website",
