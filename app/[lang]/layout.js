@@ -10,6 +10,7 @@ import "@fontsource/poppins/600.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CookieConsent from "@/components/CookieConsent";
+import Analytics from "@/components/Analytics";
 import { LOCALES, DEFAULT_LOCALE, getDict, href, buildAlternates } from "@/lib/i18n";
 
 export function generateStaticParams() {
@@ -92,6 +93,7 @@ export default function RootLayout({ children, params }) {
         <main id="contenu">{children}</main>
         <Footer lang={lang} />
         <CookieConsent lang={lang} />
+        <Analytics />
       </body>
     </html>
   );
